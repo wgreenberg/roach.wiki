@@ -10,14 +10,13 @@ Since each `GameString` represents the state of an entire game, this protocol ca
 For example:
 ```
 Base;InProgress;Black[1]
-bG1                                                                                                                     
+bG1
 Base;InProgress;Black[2];bG1;wS1 /bG1
-bG2 bG1-                                                                                                                     
+bG2 bG1-
 Base;InProgress;Black[3];bG1;wS1 /bG1;bG2 bG1-;wG1 -wS1
 bQ \bG2
 Base;InProgress;White[1];bS1
 wG1 -bS1
-
 ```
 
 Here, the first three `GameStrings` represent a single game in progress, where the AI is playing for black. However, the fourth `GameString` is for a new game where the AI is white.
